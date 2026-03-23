@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Plus Jakarta Sans", sans-serif;
+  --font-label: "Plus Jakarta Sans", sans-serif;
+
+  --color-primary: #994720;
+  --color-primary-container: #ffae8b;
+  --color-on-primary: #fff7f5;
+  --color-on-primary-container: #6c2600;
+  
+  --color-secondary: #446745;
+  --color-secondary-container: #d0f9cc;
+  --color-on-secondary-container: #3e603f;
+
+  --color-tertiary: #7a583f;
+  --color-tertiary-container: #fdceaf;
+  --color-on-tertiary-container: #64442d;
+
+  --color-surface: #faf9f8;
+  --color-surface-container: #eeeeed;
+  --color-surface-container-low: #f4f3f2;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-high: #e7e8e7;
+  --color-surface-container-highest: #e1e3e2;
+  --color-on-surface: #303333;
+  --color-on-surface-variant: #5d605f;
+  
+  --color-outline: #797b7a;
+  --color-outline-variant: #b0b2b1;
+
+  --radius-xl: 3rem;
+  --radius-lg: 2rem;
+  --radius-md: 1.5rem;
+  --radius-sm: 0.5rem;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-body antialiased;
+  }
+}
+
+@layer components {
+  .organic-gradient {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-container) 100%);
+  }
+  
+  .glass-nav {
+    @apply bg-white/80 backdrop-blur-xl;
+  }
+}
